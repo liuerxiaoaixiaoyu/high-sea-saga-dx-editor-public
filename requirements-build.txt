@@ -1,0 +1,2 @@
+# Optional Windows executable build; runtime uses Python 3.10 standard library with Tk.
+PyInstaller==6.22.3

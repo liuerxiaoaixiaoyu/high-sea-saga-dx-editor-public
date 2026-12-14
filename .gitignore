@@ -1,0 +1,5 @@
+*
+!/.gitignore
+!/hss_save_editor.py
+!/requirements-build.txt
+!/README.md
